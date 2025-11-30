@@ -1,0 +1,9 @@
+[submodule "sats-asset-manager"]
+	path = sats-asset-manager
+	url = git@github.com:gmikeska/sats-asset-manager.git
+[submodule "sats-asset-manager-demo"]
+	path = sats-asset-manager-demo
+	url = git@github.com:satscapital-org/sats-asset-manager-demo.git
+[submodule "sats-asset-manager-schema"]
+	path = sats-asset-manager-schema
+	url = git@github.com:gmikeska/sats-asset-manager-schema.git
